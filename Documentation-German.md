@@ -112,7 +112,7 @@ Um die Versand-Adresse einer einzelnen Bestellung zu analysieren, navigieren Sie
 ```
 Verkäufe → Bestellungen → Ansehen
 ```
-Dort finden Sie unter der Versand-Adresse die AddressFactory Box. 
+Dort finden Sie unter der Versand-Adresse die Address Factory Box. 
 
 Klicken Sie auf die Schaltfläche _Zustellbarkeits-Analyse durchführen_ um die Analyse durchzuführen.
 

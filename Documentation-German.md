@@ -1,8 +1,8 @@
-# Deutsche Post Direkt ADDRESSFACTORY for Magento® 2
+# Deutsche Post Direkt ADDRESSFACTORY für Magento® 2
 
 Das ADDRESSFACTORY System von Deutsche Post Direkt erlaubt es Ihnen, Ihre Adressdaten von Deutsche Post Direkt korrigieren, anreichern und um Dubletten bereinigen zu lassen. 
 
-Das Modul _addressfactory_ ermöglicht Ihnen die automatische Analyse und Korrektur deutscher Versand-Adressen durch Deutsche Post Direkt.
+Das Modul _Addressfactory_ für Magento® 2 ermöglicht Ihnen die automatische Analyse und Korrektur von Versand-Adressen in Ihrem Shopsystem durch Deutsche Post Direkt.
 
 ## Inhaltsverzeichnis
 
@@ -45,6 +45,10 @@ Das Modul verfügt nicht über einen Sandbox-Modus. Es sind in jedem Fall Zugang
 ### Installation
 
 Installieren Sie das Modul gemäß der Anweisungen in der Datei *README.md*, die Sie im Modulpackage finden. Achten Sie darauf, alle Anweisungen exakt zu befolgen und keine Schritte zu überspringen.
+
+### Deinstallation
+
+Befolgen Sie die Anleitung aus der Datei *README.md* im Modulpackage, um das Modul zu deinstallieren. Die Datei *README.md* ist im Package enthalten.
 
 ## Konfiguration
 
@@ -151,10 +155,6 @@ Die Datenschutzerklärung von Deutsche Post Direkt können sie [hier einsehen](h
 Die Spalte *Zustellbarkeits-Status* in der Bestellliste und die _Adressfactory Direct_ -Infobox der Bestelldetailseite zeigen an, wenn eine Adressen-Analyse fehlgeschlagen ist.
 
 Haben Sie das Logging aktiviert, können Sie im Magento® Log-Verzeichnis in der Log-Datei (`var/log/postdirekt_ADDRESSFACTORY.log`) die Fehlerursache ermitteln.
-
-## Modul Deinstallieren
-
-Befolgen Sie die Anleitung aus der Datei *README.md* im Modulpackage, um das Modul zu deinstallieren. Die Datei *README.md* ist im Package enthalten.
 
 ## Technischer Support
 

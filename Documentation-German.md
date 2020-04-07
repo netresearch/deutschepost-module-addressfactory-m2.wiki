@@ -1,6 +1,8 @@
-# Deutsche Post Direkt Addressfactory for Magento® 2
+# Deutsche Post Direkt ADDRESSFACTORY for Magento® 2
 
-Das Modul Addressfactory ermöglicht Ihnen die automatische Analyse und Korrektur deutscher Versand-Adressen durch Deutsche Post Direkt.
+Das ADDRESSFACTORY System von Deutsche Post Direkt erlaubt es Ihnen, Ihre Adressdaten von Deutsche Post Direkt korrigieren, anreichern und um Dubletten bereinigen zu lassen. 
+
+Das Modul _addressfactory_ ermöglicht Ihnen die automatische Analyse und Korrektur deutscher Versand-Adressen durch Deutsche Post Direkt.
 
 ## Inhaltsverzeichnis
 
@@ -34,13 +36,13 @@ Im Zweifelsfall sind die Versionsangaben in der Datei *composer.json* maßgeblic
 
 ### Zugangsdaten
 
-Das Modul kommuniziert mit dem Service *Addressfactory Direkt* von Deutsche Post Direkt. Zur Nutzung sind entsprechende Zugangsdaten notwendig, welche Sie von Deutsche Post Direkt erhalten.
+Das Modul kommuniziert mit dem Service *ADDRESSFACTORY DIRECT* von Deutsche Post Direkt. Zur Nutzung sind entsprechende Zugangsdaten notwendig, welche Sie von Deutsche Post Direkt erhalten.
 
 Weitere Informationen: https://www.deutschepost.de/de/d/deutsche-post-direkt/datafactory.html
 
 Das Modul verfügt nicht über einen Sandbox-Modus. Es sind in jedem Fall Zugangsdaten erforderlich.
 
-## Installation
+### Installation
 
 Installieren Sie das Modul gemäß der Anweisungen in der Datei *README.md*, die Sie im Modulpackage finden. Achten Sie darauf, alle Anweisungen exakt zu befolgen und keine Schritte zu überspringen.
 
@@ -54,15 +56,14 @@ Stores → Konfiguration → Kunden → Kunden Konfiguration → Deutsche Post D
 
 Im diesem Konfigurationsbereich können folgende Einstellungen vorgenommen werden:
 
-
 ### Allgemeine Konfiguration: 
 
 * *Benutzername (Username)*: Geben Sie den Nutzernamen ein, den Sie von Deutsche Post Direkt erhalten haben, siehe [Zugangsdaten](#zugangsdaten).
 * *Passwort (Password)*: Geben Sie das Passwort für den o.g. Nutzer ein.
 
-### Addressfactory Direct Einstellungen:
+### ADDRESSFACTORY DIRECT Einstellungen:
 
-* *Logging aktivieren (Logging enabled)*: Wenn aktiviert, wird die Kommunikation mit dem *Addressfactory Direct* Service, je nach Protokollierungsstufe, in `var/log/postdirekt_addressfactory.log` protokolliert.
+* *Logging aktivieren (Logging enabled)*: Wenn aktiviert, wird die Kommunikation mit dem *ADDRESSFACTORY DIRECT* Service, je nach Protokollierungsstufe, in `var/log/postdirekt_addressfactory.log` protokolliert.
 
 > Achtung: Logs können sensible Kundendaten enthalten! Die Protokollierung sollte nur zur Fehlerbehebung aktiviert werden. Anfallende Logs sollten regelmäßig gelöscht werden.
 
@@ -119,7 +120,7 @@ Um die Versand-Adresse einer einzelnen Bestellung zu analysieren, navigieren Sie
 Verkäufe → Bestellungen → Ansehen
 ```
 
-Dort finden Sie unter der Versand-Adresse die _Addressfactory Direct_ Infobox. 
+Dort finden Sie unter der Versand-Adresse die _ADDRESSFACTORY DIRECT_ Infobox. 
 
 Klicken Sie auf die Schaltfläche _Zustellbarkeits-Analyse durchführen_ um die Analyse durchzuführen.
 
@@ -137,7 +138,7 @@ Für *Analyse und Korrektur* verwenden Sie die Massenaktion _Postdirekt Address 
 
 ## Datenschutz
 
-Das Modul sendet zur Ausführung der Adressen-Analyse persönliche Kundendaten an den Deutsche Post Direkt *Addressfactory Direct* Webservice. 
+Das Modul sendet zur Ausführung der Adressen-Analyse persönliche Kundendaten an den Deutsche Post Direkt *ADDRESSFACTORY DIRECT* Webservice. 
 
 Die übermittelten Daten sind die Versandadresse einschließlich Vorname, Nachname, Straße, Hausnummer, Postleitzahl und Ort.
 
@@ -149,7 +150,7 @@ Die Datenschutzerklärung von Deutsche Post Direkt können sie [hier einsehen](h
 
 Die Spalte *Zustellbarkeits-Status* in der Bestellliste und die _Adressfactory Direct_ -Infobox der Bestelldetailseite zeigen an, wenn eine Adressen-Analyse fehlgeschlagen ist.
 
-Haben Sie das Logging aktiviert, können Sie im Magento® Log-Verzeichnis in der Log-Datei (`var/log/postdirekt_addressfactory.log`) die Fehlerursache ermitteln.
+Haben Sie das Logging aktiviert, können Sie im Magento® Log-Verzeichnis in der Log-Datei (`var/log/postdirekt_ADDRESSFACTORY.log`) die Fehlerursache ermitteln.
 
 ## Modul Deinstallieren
 

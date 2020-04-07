@@ -1,6 +1,6 @@
 # Deutsche Post Direkt Addressfactory for Magento® 2
 
-Das Modul Addressfactory ermöglicht Ihnen deutsche Versand-Addressen Ihrer Bestellungen vor dem Versand von Deutsche Post Direkt analysieren und korrigieren zu lassen.
+Das Modul Addressfactory ermöglicht Ihnen die automatische Analyse und Korrektur deutscher Versand-Adressen durch Deutsche Post Direkt.
 
 ## Inhaltsverzeichnis
 
@@ -21,9 +21,7 @@ Folgende Magento® 2-Versionen werden vom Modul unterstützt:
 
 Folgende PHP-Versionen werden vom Modul unterstützt:
 
-* PHP 7.1+
-* PHP 7.2+
-* PHP 7.3+
+* PHP 7.1.3 und neuer
 
 Weitere Informationen finden Sie auch in diesen Dateien im Modulpackage:
 
@@ -40,9 +38,11 @@ Das Modul kommuniziert mit dem Service *Addressfactory Direkt* von Deutsche Post
 
 Weitere Informationen: https://www.deutschepost.de/de/d/deutsche-post-direkt/datafactory.html
 
+Das Modul verfügt nicht über einen Sandbox-Modus. Es sind in jedem Fall Zugangsdaten erforderlich.
+
 ## Installation
 
-Installieren Sie das Modul gemäß der Anweisung in der Datei *README.md*, die Sie im Modulpackage finden. Achten Sie darauf, alle Anweisungen exakt zu befolgen und keine Schritte zu überspringen.
+Installieren Sie das Modul gemäß der Anweisungen in der Datei *README.md*, die Sie im Modulpackage finden. Achten Sie darauf, alle Anweisungen exakt zu befolgen und keine Schritte zu überspringen.
 
 ## Konfiguration
 
@@ -54,29 +54,34 @@ Stores → Konfiguration → Kunden → Kunden Konfiguration → Deutsche Post D
 
 Im diesem Konfigurationsbereich können folgende Einstellungen vorgenommen werden:
 
-Das Modul verfügt nicht über einen Sandbox-Modus. Es sind in jedem Fall [Zugangsdaten](#zugangsdaten) erforderlich.
 
 ### Allgemeine Konfiguration: 
+
 * *Benutzername (Username)*: Geben Sie den Nutzernamen ein, den Sie von Deutsche Post Direkt erhalten haben, siehe [Zugangsdaten](#zugangsdaten).
 * *Passwort (Password)*: Geben Sie das Passwort für den o.g. Nutzer ein.
 
 ### Addressfactory Direct Einstellungen:
+
 * *Logging aktivieren (Logging enabled)*: Wenn aktiviert, wird die Kommunikation mit dem *Addressfactory Direct* Service, je nach Protokollierungsstufe, in `var/log/postdirekt_addressfactory.log` protokolliert.
-Die Protokollierung sollte nur zur Fehlerbehebung aktiviert sein, und die Logs sollten regelmäßig gelöscht werden.
+
+> Achtung: Logs können sensible Kundendaten enthalten! Die Protokollierung sollte nur zur Fehlerbehebung aktiviert werden. Anfallende Logs sollten regelmäßig gelöscht werden.
+
 * *Log Level*: Auswahl der Protokollierungsstufe
-* *Konfigurationsname*:
-* *Mandanten-Name*:
+* *Konfigurationsname*: Tragen Sie hier den Name der gewünschten Abgleich-Konfiguration ein, den sie von Deutsche Post Direkt erhalten haben.
+* *Mandanten-Name*: Falls Sie die API-Anfragen dieses Moduls einem bestimmten Mandanten zuordnen möchten, tragen Sie hier den Benutzer des Mandanten ein.
 * *Nicht zustellbare Bestellungen*: Wenn aktiviert, werden nicht zustellbare Bestellungen automatisch nach der Adressanalyse zurückgestellt.
 * *Unzustellbare Bestellungen*: Wenn aktiviert, werden unzustellbare Bestellungen automatisch nach der Adressanalyse storniert.
-* *Korrigierbare Bestellungen*: Wenn aktiviert, wird die Versand-Adresse automatisch nach der Adressanalyse korrigiert.
-* *Automatische Adress-Analyse*: Entscheiden Sie, ob die Sie die Analyse manuell, automatisch via Cron oder bei Bestellungsabschluß durchführen (lassen) wollen.
+* *Korrigierbare Bestellungen*: Wenn aktiviert, wird die Versand-Adresse falls möglich automatisch nach der Adressanalyse korrigiert.
+* *Automatische Adressen-Analyse*: Entscheiden Sie, ob die die Analyse nur manuell, automatisch via Cron oder automatisch bei Bestellungsabschluss durchgeführt werden soll.
+
+> Nutzen Sie die Option "Analyse bei Bestellungsabschluss" nur, falls im Zusammenhang mit "Analyse via Cron" Probleme auftreten. Wenden Sie sich zuvor an unseren [Support](#technischer_support).
 
 ## Modulnutzung
 
 Das Modul stellt im Adminpanel in der Bestellungsübersicht eine separate Spalte *Zustellbarkeits-Status* bereit. Die möglichen Einträge sind:
 
 * Nicht analysiert (Manuelle Analyse oder keine deutsche Adresse)
-* Ausstehend (Analyse via Cron)
+* Ausstehend (Nur bei "Analyse via Cron")
 * Unzustellbar
 * Zustellbar
 * Möglicherweise zustellbar
@@ -88,22 +93,23 @@ Das Modul stellt im Adminpanel in der Bestellungsübersicht eine separate Spalte
 
 #### Analyse bei Bestellabschluß
 
-Die Adress-Analyse wird automatisch nach Bestellabschluß durchgeführt. Haben Sie alle Optionen in der [Konfiguration](#addressfactory_direct_einstellungen) aktiviert, wird: 
+Die Adressen-Analyse wird automatisch nach Bestellabschluß durchgeführt. Haben Sie alle Optionen in der [Konfiguration](#addressfactory_direct_einstellungen) aktiviert, wird: 
+
 * wenn möglich automatisch korrigiert
 * und bei möglicher Zustellbarkeit zurückgestellt (kann manuell wieder freigeben werden)
 * bei Unzustellbarkeit storniert
 
-Haben Sie keine automatische Korrektur, Zurückstellung oder Stronierung aktiviert, können Sie diese [manuell](#manuelle_adress-analyse) vornehmen.
+Haben Sie keine automatische Korrektur, Zurückstellung oder Stronierung aktiviert, können Sie diese [manuell](#manuelle_adressen-analyse) vornehmen.
 
 #### Analyse via Cron
 
-Sie können die Versand-Adressen aller Bestelllungen, die den Zustellbarkeits-Status _Ausstehend_ haben, automatisiert alle 5 Minuten analysieren und je nach [Konfiguration](#addressfactory_direct_einstellungen) aktualisieren lassen.
+Sie können die Versand-Adressen aller neu eingehenden Bestelllungen automatisiert alle 5 Minuten analysieren und je nach [Konfiguration](#addressfactory_direct_einstellungen) aktualisieren lassen.
 
 Es wird empfohlen, den Zustellbarkeits-Status im Auge zu behalten, um eine Anhäufung fehlgeschlagener Analysen zu vermeiden. 
 
-### Manuelle Adress-Analyse
+### Manuelle Adressen-Analyse
 
-Die manuelle Adress-Analyse kann im Adminpanel einzeln oder gesammelt durchgeführt werden (Massenaktion).
+Die manuelle Adressen-Analyse kann im Adminpanel einzeln oder gesammelt durchgeführt werden (Massenaktion).
 
 #### Einzelanalyse
 
@@ -112,7 +118,8 @@ Um die Versand-Adresse einer einzelnen Bestellung zu analysieren, navigieren Sie
 ```
 Verkäufe → Bestellungen → Ansehen
 ```
-Dort finden Sie unter der Versand-Adresse die Address Factory Box. 
+
+Dort finden Sie unter der Versand-Adresse die _Addressfactory Direct_ Infobox. 
 
 Klicken Sie auf die Schaltfläche _Zustellbarkeits-Analyse durchführen_ um die Analyse durchzuführen.
 
@@ -120,31 +127,31 @@ Anschließend haben Sie die Möglichkeiten die Versand-Adresse:
 
 * nach dem Vorschlag korrigieren zu lassen
 * manuell zu bearbeiten
-* die Bestellung zu stornieren oder zurückgestellte Bestellungen wieder freizugeben. 
+* die Bestellung zu stornieren oder
+* zurückgestellte Bestellungen wieder freizugeben. 
 
 #### Massenaktion
 
-Um mehrere bestimmte Bestellungen manuell analysieren zu lassen, navigieren Sie zur Bestellliste, wählen die zu analysierenden Bestellungen aus und verwenden Sie die Massenaktion _Post Direkt Adressfactory_ -> _Zustellbarkeit überprüfen_ .
+Um mehrere Bestellungen manuell analysieren zu lassen, navigieren Sie zur Bestellliste, wählen die zu analysierenden Bestellungen aus und verwenden die Massenaktion _Post Direkt Adressfactory_ -> _Zustellbarkeit überprüfen_ .
 Für *Analyse und Korrektur* verwenden Sie die Massenaktion _Postdirekt Address Factory_ ->  _Zustellbarkeit überprüfen und verbessern_ 
 
 ## Datenschutz
 
-Das Modul sendet Kundendaten zur Ausführung der Adress-Analyse an den Postdirekt Addressfactory Direct Webservice. 
+Das Modul sendet zur Ausführung der Adressen-Analyse persönliche Kundendaten an den Deutsche Post Direkt *Addressfactory Direct* Webservice. 
 
-...
+Die übermittelten Daten sind die Versandadresse einschließlich Vorname, Nachname, Straße, Hausnummer, Postleitzahl und Ort.
 
+Bevor Sie diese Daten an Deutsche Post Direkt übertragen, müssen Sie unter Umständen die Einwilligung der betroffenen Kunden einholen, z.B. über einen Hinweis in der Datenschutzerklärung Ihres Shops.
 
+Die Datenschutzerklärung von Deutsche Post Direkt können sie [hier einsehen](https://www.deutschepost.de/de/d/deutsche-post-direkt/deutsche-post-direkt-datenschutz.html).
 
 ## Fehlerbehebung
 
-Die Spalte *Zustellbarkeits-Status* in der Bestellliste und die Adressfactory-Box der Bestelldetailseite zeigen an wenn eine Adress-Analyse fehlgeschlagen ist.
+Die Spalte *Zustellbarkeits-Status* in der Bestellliste und die _Adressfactory Direct_ -Infobox der Bestelldetailseite zeigen an, wenn eine Adressen-Analyse fehlgeschlagen ist.
 
-Haben Sie das Logging aktiviert, können Sie im Magento® Log-Verzeichnis in der Log-Datei:
-* `var/log/postdirekt_addressfactory.log`
+Haben Sie das Logging aktiviert, können Sie im Magento® Log-Verzeichnis in der Log-Datei (`var/log/postdirekt_addressfactory.log`) die Fehlerursache ermitteln.
 
-die Fehlerursache finden.
-
-## Modul deinstallieren
+## Modul Deinstallieren
 
 Befolgen Sie die Anleitung aus der Datei *README.md* im Modulpackage, um das Modul zu deinstallieren. Die Datei *README.md* ist im Package enthalten.
 

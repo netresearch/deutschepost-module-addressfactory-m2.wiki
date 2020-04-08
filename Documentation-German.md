@@ -111,11 +111,11 @@ Zunächst sehen Sie eine Zusammenfassung der Zustellbarkeitswahrscheinlichkeit i
 - *Unzustellbar*: Die Adresse ist nicht postalisch korrekt oder existiert nicht
 - *Korrektur empfohlen*: *ADDRESSFACTORY* hat an dieser Adresse maßgebliche Änderungen vorgenommen
 
-Darunter in der Infobox sehen Sie, falls verfügbar, eine Liste von für die Zustellbarkeit relevanten Adress-Informationen. Diese Daten werden aus den Status-Schlüsseln des *ADDRESSFACTORY* zusammengestellt. Wenn Sie den zugrundeliegenden Schlüssel erfahren möchten, halten Sie Ihren Mauszeiger einen Moment über einem Eintrag.
+Darunter sehen Sie, falls verfügbar, eine Liste von für die Zustellbarkeit relevanten Informationen. Diese Daten werden aus den Status-Schlüsseln der *ADDRESSFACTORY*-Analyse zusammengestellt. Wenn Sie den zugrundeliegenden Schlüssel erfahren möchten, halten Sie Ihren Mauszeiger einen Moment über einem Eintrag.
 
-Falls verfügbar wird darunter eine Vorschau der von *ADDRESSFACTORY* korrigierten Versandadresse angezeigt. Änderungen zur Ursprungsadresse werden farbig hervorgehoben. Falls Sie diese korrigierte Adresse in die Magento-Bestellung übernehmen möchten, Wählen Sie die Schaltfläche "Automatisch Korrigieren".
+Falls verfügbar wird darunter eine Vorschau der durch *ADDRESSFACTORY* korrigierten Versandadresse angezeigt. Änderungen zur Ursprungsadresse werden farbig hervorgehoben. Falls Sie diese korrigierte Adresse in die Magento-Bestellung übernehmen möchten, Wählen Sie die Schaltfläche "Automatisch Korrigieren".
 
-Außerdem steht Ihnen in der Infobox weitere Aktionen zur verfügung. Hier können Sie
+Außerdem stehen Ihnen in der Infobox weitere Aktionen zur Verfügung. Hier können Sie
 
 - die Versandadresse manuell bearbeiten,
 - die Bestellung zu stornieren, oder

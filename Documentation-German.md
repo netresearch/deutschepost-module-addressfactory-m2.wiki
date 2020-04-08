@@ -107,7 +107,7 @@ Dort finden Sie unter der Versand-Adresse die *ADDRESSFACTORY DIRECT* Infobox. F
 Zunächst sehen Sie eine Zusammenfassung der Zustellbarkeitswahrscheinlichkeit in Form eines Zustellbarkeits-*Score*. Dies sind die möglichen *Scores* und ihre Bedeutung:
 
 - *Zustellbar*: Die Adresse ist zustellbar, der Empfänger ist *ADDRESSFACTORY* bekannt
-- *Möglicherweise Zustellbar*: Die Adresse ist postalisch korrekt, aber der Empfänger ist *ADDRESSFACTORY* nicht bekannt 
+- *Möglicherweise zustellbar*: Die Adresse ist postalisch korrekt, aber der Empfänger ist *ADDRESSFACTORY* nicht bekannt 
 - *Unzustellbar*: Die Adresse ist nicht postalisch korrekt oder existiert nicht
 - *Korrektur empfohlen*: *ADDRESSFACTORY* hat an dieser Adresse maßgebliche Änderungen vorgenommen
 

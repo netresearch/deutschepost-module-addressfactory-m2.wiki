@@ -55,19 +55,19 @@ Befolgen Sie die Anleitung aus der Datei *README.md* im Modulpackage, um das Mod
 Die Konfigurations-Einstellungen finden Sie im Magento® 2 Adminpanel unter:
 
 ```
-Stores → Konfiguration → Kunden → Kunden Konfiguration → Deutsche Post Direkt
+Stores → Konfiguration → Kunden → Deutsche Post Direkt
 ```
 
 Im diesem Konfigurationsbereich können folgende Einstellungen vorgenommen werden:
 
 ### Allgemeine Konfiguration: 
 
-- *Benutzername (Username)*: Geben Sie den Nutzernamen ein, den Sie von Deutsche Post Direkt erhalten haben, siehe [Zugangsdaten](#zugangsdaten).
-- *Passwort (Password)*: Geben Sie das Passwort für den o.g. Nutzer ein.
+- *Api Benutzer*: Geben Sie den Nutzernamen ein, den Sie von Deutsche Post Direkt erhalten haben, siehe [Zugangsdaten](#zugangsdaten).
+- *Api Passwort*: Geben Sie das Passwort für den o.g. Nutzer ein.
 
 ### *ADDRESSFACTORY DIRECT* Einstellungen:
 
-- *Logging aktivieren (Logging enabled)*: Wenn aktiviert, wird die Kommunikation mit dem *ADDRESSFACTORY DIRECT* Service, je nach Protokollierungsstufe, in `var/log/postdirekt_addressfactory.log` protokolliert.
+- *Logging*: Wenn aktiviert, wird die Kommunikation mit dem *ADDRESSFACTORY DIRECT* Service, je nach Protokollierungsstufe, in `var/log/postdirekt_addressfactory.log` protokolliert.
 
 > Achtung: Logs können sensible Kundendaten enthalten! Die Protokollierung sollte nur zur Fehlerbehebung aktiviert werden. Anfallende Logs sollten regelmäßig gelöscht werden.
 

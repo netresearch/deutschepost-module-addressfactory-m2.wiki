@@ -113,12 +113,12 @@ Zunächst sehen Sie eine Zusammenfassung der Zustellbarkeitswahrscheinlichkeit i
 
 Darunter sehen Sie, falls verfügbar, eine Liste von für die Zustellbarkeit relevanten Informationen. Diese Daten werden aus den Status-Schlüsseln der *ADDRESSFACTORY*-Analyse zusammengestellt. Wenn Sie den zugrundeliegenden Schlüssel erfahren möchten, halten Sie Ihren Mauszeiger einen Moment über einem Eintrag.
 
-Falls verfügbar wird darunter eine Vorschau der durch *ADDRESSFACTORY* korrigierten Versandadresse angezeigt. Änderungen zur Ursprungsadresse werden farbig hervorgehoben. Falls Sie diese korrigierte Adresse in die Magento-Bestellung übernehmen möchten, Wählen Sie die Schaltfläche "Automatisch Korrigieren".
+Falls verfügbar, wird darunter eine Vorschau der durch *ADDRESSFACTORY* korrigierten Versandadresse angezeigt. Änderungen zur Ursprungsadresse werden farbig hervorgehoben. Falls Sie diese korrigierte Adresse in die Magento-Bestellung übernehmen möchten, wählen Sie die Schaltfläche "Automatisch korrigieren".
 
 Außerdem stehen Ihnen in der Infobox weitere Aktionen zur Verfügung. Hier können Sie
 
 - die Versandadresse manuell bearbeiten,
-- die Bestellung zu stornieren, oder
+- die Bestellung stornieren, oder
 - eine zurückgestellte Bestellung wieder freigeben.
 
 ### Automatische Analyse

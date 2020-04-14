@@ -75,7 +75,7 @@ In this configuration section, the following settings can be made:
 - *Log Level*: Select the desired logging level
 - *Configuration Name*: Enter the name of the desired synchronization configuration that you have received from Deutsche Post Direkt here.
 - *Mandate Name*: If you want to assign the API requests of this module to a specific client, enter the username of the client here.
-- *Non-deliverable Orders*: If activated, non-deliverable orders are automatically put on hold after the address analysis.
+- *Possibly deliverable Orders*: If activated, possibly deliverable orders are automatically put on hold after the address analysis.
 - *Undeliverable Orders*: If activated, undeliverable orders are automatically cancelled after the address analysis.
 - *Improveable Orders*: If activated, the shipping address is automatically corrected after the address analysis if possible.
 - *Automatic Address Analysis*: Decide whether the analysis should only be performed manually, automatically via Cron or automatically on order placement.

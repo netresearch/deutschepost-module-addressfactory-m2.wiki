@@ -2,7 +2,7 @@
 
 The *ADDRESSFACTORY* system of Deutsche Post Direkt allows you to have your address data corrected, enriched and cleansed of duplicates by Deutsche Post Direkt. 
 
-The module *Addressfactory* for Magento® 2 allows you to automatically analyze and correct shipping addresses in your shop system by Deutsche Post Direkt.
+The module *Addressfactory* for Magento® 2 allows you to automatically analyze and correct shipping addresses in your shop system using the service of Deutsche Post Direkt.
 
 ## Table of contents
 
@@ -17,14 +17,14 @@ The following requirements must be met for the smooth operation of the module.
 
 The following Magento® 2 versions are supported:
 
-- Open Source 2.3.0 und newer
-- Commerce 2.3.0 und newer
+- Open Source 2.3.0 and newer
+- Commerce 2.3.0 and newer
 
 ### PHP
 
 These PHP versions are supported:
 
-- PHP 7.1.3 und newer
+- PHP 7.1.3 and newer
 
 You can also find more information in these files in the module package:
 
@@ -33,9 +33,9 @@ You can also find more information in these files in the module package:
 
 If in doubt: the version information in the file *composer.json* supersedes any other information.
 
-## Hints for Using the Module
+## Hints for using the Module
 
-### Login Credentials
+### Login credentials
 
 The module communicates with the service *ADDRESSFACTORY DIRECT* by Deutsche Post Direkt. To use this service, login credentials are required. You must obtain valid credentials from Deutsche Post Direkt.
 
@@ -49,14 +49,14 @@ Install the module according to the instructions from the file *README.md* which
 
 ### Uninstallation
 
-To uninstall the module, follow the steps described in the file *README.md* from the module package.
+To uninstall the module, follow the steps described in the file *README.md* which you can find in the module package..
 
 ## Configuration
 
 The configuration in the Magento® 2 admin panel can be found here:
 
 ```
-Stores → Configration → Customers → Deutsche Post Direkt
+Stores → Configuration → Customers → Deutsche Post Direkt
 ```
 
 In this configuration section, the following settings can be made:
@@ -70,23 +70,23 @@ In this configuration section, the following settings can be made:
 
 - *Logging*: If enabled, communication with the *ADDRESSFACTORY DIRECT* service is logged in `var/log/postdirekt_addressfactory.log`, depending on the logging level.
 
-> Attention: Logs can contain sensitive customer data! Logging should only be activated for troubleshooting purposes. Incoming logs should be deleted regularly.
+> Attention: Logs can contain sensitive customer data! Logging should only be activated for troubleshooting purposes. The logs should be deleted regularly.
 
-- *Log Level*: Selecting the Logging Level
+- *Log Level*: Select the desired logging level
 - *Configuration Name*: Enter the name of the desired synchronization configuration that you have received from Deutsche Post Direkt here.
-- *Mandate Name*: If you want to assign the API requests of this module to a specific client, enter the user of the client here.
+- *Mandate Name*: If you want to assign the API requests of this module to a specific client, enter the username of the client here.
 - *Non-deliverable Orders*: If activated, non-deliverable orders are automatically put on hold after the address analysis.
 - *Undeliverable Orders*: If activated, undeliverable orders are automatically cancelled after the address analysis.
 - *Improveable Orders*: If activated, the shipping address is automatically corrected after the address analysis if possible.
 - *Automatic Address Analysis*: Decide whether the analysis should only be performed manually, automatically via Cron or automatically on order placement.
 
-> Only use the option "Analysis on order placement" if problems occur in connection with "Analysis via Cron". Please contact our [support](#technischer_support) first.
+> Only use the option "Analysis on order placement" if problems occur in connection with "Analysis via Cron". Please contact our [support](#Technical_support) first.
 
-## Module Usage
+## Module usage
 
-The module provides a separate column *delivery status* in the orders grid in the admin panel. The possible entries are:
+The module provides a separate column *Delivery status* in the Orders grid in the admin panel. The possible entries are:
 
-- Not analysed (manual analysis or no german address)
+- Not analysed (manual analysis or no German address)
 - Pending (only for "Analysis via Cron")
 - Undeliverable
 - Deliverable
@@ -95,52 +95,52 @@ The module provides a separate column *delivery status* in the orders grid in th
 - Address corrected
 - Analysis failed
 
-### The *ADDRESSFACTORY DIRECT* Infobox
+### The *ADDRESSFACTORY DIRECT* info box
 
-The *ADDRESSFACTORY DIRECT* infobox is the central point for the functions of the *Addressfactory* module for individual orders. Navigate to the order details page to find the infobox. 
+The *ADDRESSFACTORY DIRECT* info box is the central point for the functions of the *Addressfactory* module for individual orders. Navigate to the order details page to find the info box. 
 
 ```
 Sales → Orders → View
 ```
 
-There you will find the *ADDRESSFACTORY DIRECT* info box under the shipping address. If an *ADDRESSFACTORY* analysis has already been performed, the results are displayed here. This includes the following elements:
+You will find the *ADDRESSFACTORY DIRECT* info box below the shipping address. If an *ADDRESSFACTORY* analysis has already been performed, the results are displayed here. This includes the following elements:
 
 First you will see a summary of the likelihood of delivery in the form of a deliverability-*score*. These are the possible *scores* and their meaning:
 
-- *Deliverable*: The address is deliverable, the recipient is *ADDRESSFACTORY* known
-- *Possibly deliverable*: The address is postal correct, but the recipient is *ADDRESSFACTORY* not known
-- *Undeliverable*: The address is not correct by mail or does not exist
+- *Deliverable*: The address is deliverable, the recipient is known to the *ADDRESSFACTORY*
+- *Possibly deliverable*: The address is technically correct, but the recipient is not known to the *ADDRESSFACTORY*
+- *Undeliverable*: The address is not correct or does not exist
 - *Correction recommended*: *ADDRESSFACTORY* has made significant changes at this address
 
-Below this, you will see a list of information relevant to deliverability, if available. This data is compiled from the status keys of the *ADDRESSFACTORY* analysis. If you want to know the underlying key, hold your mouse pointer over an entry for a moment.
+Below this, you will see a list of information relevant to deliverability, if available. This data is compiled from the status keys of the *ADDRESSFACTORY* analysis. If you want to see the underlying key, hold your mouse cursor over an entry for a moment.
 
-If available, a preview of the shipping address corrected by *ADDRESSFACTORY* is displayed below. Changes to the source address are highlighted in color. Select the button "Auto-Correct Address" if you want to include this corrected address in your Magento order.
+If available, a preview of the shipping address corrected by *ADDRESSFACTORY* is displayed below. Changes to the original address are highlighted in color. Click the button "Auto-correct address" if you want to include this corrected address in your Magento order.
 
 The info box also contains further actions. Here you can:
 
-- manually edit the shipping address
-- cancel the order or
-- unhold a holded order
+- manually edit the shipping address,
+- cancel the order, or
+- unhold an order that is on hold.
 
-#### Automatic Analysis
+#### Automatic analysis
 
-The address analysis is automatically performed on order placement. If you have activated all options in the [Configuration](#addressfactory_direct_settings), the:
+The address analysis is automatically performed on order placement. If you have activated all options in the [Configuration](#addressfactory_direct_settings):
 
-- automatically corrected if possible
-- set on hold if possibly deliverable (can manually unhold)
-- canceled if undeliverable
+- the address is automatically corrected if possible,
+- the order is set on hold if only "possibly deliverable" (can manually unhold),
+- the order is canceled if undeliverable.
 
-If you have not activated automatic correction, put on hold or cancel, you can do this [manually](#manual_address analysis).
+If you have not activated automatic correction, holding, or cancelling, you can do this [manually](#manual_address analysis).
 
-#### Analysis via cron
+#### Analysis via Cron
 
-You can have the shipping addresses of all new incoming orders automatically analyzed every 5 minutes and updated according to [Configuration](#addressfactory_direct_settings).
+You can have the shipping addresses of all new incoming orders automatically analyzed and updated every 5 minutes according to the [configuration](#addressfactory_direct_settings).
 
-It is recommended to keep an eye on the deliverability status to avoid an accumulation of failed analyses. 
+It is recommended to keep an eye on the deliverability status to avoid an accumulation of failed analyses.
 
-### Manual Address Analysis
+### Manual address analysis
 
-The manual address analysis can be performed individually or collectively in the admin panel (mass action).
+The manual address analysis can be performed individually or collectively (mass-action) in the admin panel.
 
 #### Individual analysis
 
@@ -150,34 +150,36 @@ Navigate to the order details page to analyze the shipping address of an individ
 Sales → Orders → View
 ```
 
-There you will find the *ADDRESSFACTORY DIRECT* info box under the shipping address.
+You will find the *ADDRESSFACTORY DIRECT* info box below the shipping address.
 
-Click on the *Perform Deliverability Analysis* button to perform the analysis.
+Click the *Perform Deliverability Analysis* button to perform the analysis.
 
-The result of the *ADDRESSFACTORY* analysis is then displayed in the info box. You now have the option
+The result of the *ADDRESSFACTORY* analysis is then displayed in the info box. You now have these options:
 
-- to transfer a possible suggestion from *ADDRESSFACTORY* into your Magento system,
-- manually edit the shipping address
+- transfer a possible suggestion from *ADDRESSFACTORY* into your Magento system,
+- manually edit the shipping address,
 - cancel the order, or
-- unhold the order
+- unhold the order.
 
 #### Massaction
 
-To analyze several purchase orders manually, navigate to the order grid, select the purchase orders to be analyzed and use the mass action *Post Direkt Adressfactory* -> *Check Deliverability* .
+To analyze several orders manually, navigate to the order grid, select the orders to be analyzed and use the mass action *Post Direkt Adressfactory* -> *Check Deliverability*.
+
 For *analysis and correction*, use the mass action *Postdirekt Address Factory* -> *Check and Improve Deliverability*.
 
 ## Data Protection / GDPR
 
-The module transmitts personal customer data to the Deutsche Post Direkt *ADDRESSFACTORY DIRECT* web service to perform the address analysis. 
+The module transmits personal customer data to the Deutsche Post Direkt *ADDRESSFACTORY DIRECT* web service to perform the address analysis. 
 
 The transmitted data is the shipping address including first name, last name, street, house number, postal code and city.
-According to the GDPR, the merchant needs the agreement from the customer to pass this data on to Deutsch Post Direkt, e.g. via the shop's terms and conditions.
+
+According to the GDPR, the merchant needs the agreement from the customer to pass this data on to Deutsche Post Direkt, e.g. via the shop's privacy policy or terms and conditions.
 
 You can view the privacy policy of Deutsche Post Direkt [here] (https://www.deutschepost.de/en/d/deutsche-post-direkt/deutsche-post-direkt-datenschutz.html).
 
 ## Troubleshooting
 
-The *Deliverability Status* column in the order grid and the *Adressfactory Direct* info box on the order details page indicate when an address analysis has failed.
+The *Deliverability Status* column in the order grid and the *Adressfactory Direct* info box on the order details page indicate if an address analysis has failed.
 
 If you have activated logging, you can find the cause of the error in the Magento® log directory in the log file (`var/log/postdirekt_ADDRESSFACTORY.log`).
 
@@ -186,4 +188,4 @@ If you have questions or encounter problems, please take a look at the Support P
 
 [postdirekt.support.netresearch.de](http://postdirekt.support.netresearch.de/)
 
-If the problem cannot be resolved, you can contact the support team via the Support Portal or by sending an email to <postdirekt.support@netresearch.de>.
+If the problem cannot be resolved, you can [contact the support team](http://postdirekt.support.netresearch.de/support/tickets/new) via the Support Portal or send an email to <postdirekt.support@netresearch.de>

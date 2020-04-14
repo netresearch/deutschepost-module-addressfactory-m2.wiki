@@ -2,7 +2,7 @@
 
 Das *ADDRESSFACTORY* System von Deutsche Post Direkt erlaubt es Ihnen, Ihre Adressdaten von Deutsche Post Direkt korrigieren, anreichern und um Dubletten bereinigen zu lassen. 
 
-Das Modul *Addressfactory* für Magento® 2 ermöglicht Ihnen die automatische Analyse und Korrektur von Versand-Adressen in Ihrem Shopsystem durch Deutsche Post Direkt.
+Das Modul *Addressfactory* für Magento® 2 ermöglicht Ihnen die automatische Analyse und Korrektur von Versand-Adressen in Ihrem Shopsystem durch den Service von Deutsche Post Direkt.
 
 ## Inhaltsverzeichnis
 
@@ -111,7 +111,7 @@ Zunächst sehen Sie eine Zusammenfassung der Zustellbarkeitswahrscheinlichkeit i
 - *Unzustellbar*: Die Adresse ist nicht postalisch korrekt oder existiert nicht
 - *Korrektur empfohlen*: *ADDRESSFACTORY* hat an dieser Adresse maßgebliche Änderungen vorgenommen
 
-Darunter sehen Sie, falls verfügbar, eine Liste von für die Zustellbarkeit relevanten Informationen. Diese Daten werden aus den Status-Schlüsseln der *ADDRESSFACTORY*-Analyse zusammengestellt. Wenn Sie den zugrundeliegenden Schlüssel erfahren möchten, halten Sie Ihren Mauszeiger einen Moment über einem Eintrag.
+Darunter sehen Sie, falls verfügbar, eine Liste von für die Zustellbarkeit relevanten Informationen. Diese Daten werden aus den Status-Schlüsseln der *ADDRESSFACTORY*-Analyse zusammengestellt. Wenn Sie den zugrunde liegenden Schlüssel erfahren möchten, halten Sie Ihren Mauszeiger einen Moment über einem Eintrag.
 
 Falls verfügbar, wird darunter eine Vorschau der durch *ADDRESSFACTORY* korrigierten Versandadresse angezeigt. Änderungen zur Ursprungsadresse werden farbig hervorgehoben. Falls Sie diese korrigierte Adresse in die Magento-Bestellung übernehmen möchten, wählen Sie die Schaltfläche "Automatisch korrigieren".
 
@@ -127,11 +127,11 @@ Außerdem stehen Ihnen in der Infobox weitere Aktionen zur Verfügung. Hier kön
 
 Die Adressen-Analyse wird automatisch nach Bestellabschluß durchgeführt. Haben Sie alle Optionen in der [Konfiguration](#addressfactory_direct_einstellungen) aktiviert, wird: 
 
-- wenn möglich automatisch korrigiert
-- und bei möglicher Zustellbarkeit zurückgestellt (kann manuell wieder freigeben werden)
-- bei Unzustellbarkeit storniert
+- die Adresse automatisch korrigiert sofern möglich,
+- die Bestellung bei "möglicherweiser Zustellbarkeit" zurückgestellt (kann manuell wieder freigeben werden),
+- die Bestellung bei Unzustellbarkeit storniert.
 
-Haben Sie keine automatische Korrektur, Zurückstellung oder Stronierung aktiviert, können Sie diese [manuell](#manuelle_adressen-analyse) vornehmen.
+Haben Sie keine automatische Korrektur, Zurückstellung oder Stornierung aktiviert, können Sie dies [manuell](#manuelle_adressen-analyse) vornehmen.
 
 #### Analyse via Cron
 
@@ -141,7 +141,7 @@ Es wird empfohlen, den Zustellbarkeits-Status im Auge zu behalten, um eine Anhä
 
 ### Manuelle Adressen-Analyse
 
-Die manuelle Adressen-Analyse kann im Adminpanel einzeln oder gesammelt durchgeführt werden (Massenaktion).
+Die manuelle Adressen-Analyse kann im Adminpanel einzeln oder gesammelt (Massenaktion) durchgeführt werden.
 
 #### Einzelanalyse
 
@@ -153,18 +153,19 @@ Verkäufe → Bestellungen → Ansehen
 
 Dort finden Sie unter der Versand-Adresse die *ADDRESSFACTORY DIRECT* Infobox.
 
-Klicken Sie auf die Schaltfläche *Zustellbarkeits-Analyse durchführen* um die Analyse durchzuführen.
+Klicken Sie auf die Schaltfläche *Zustellbarkeits-Analyse durchführen*, um die Analyse durchzuführen.
 
-Daraufhin wird in der Infobox das Ergebnis der *ADDRESSFACTORY* Analyse angezeigt. Sie haben nun die Möglichkeit
+Daraufhin wird in der Infobox das Ergebnis der *ADDRESSFACTORY*-Analyse angezeigt. Sie haben nun die folgenden Möglichkeiten:
 
-- einen eventuellen Korrekturvorschlag von *ADDRESSFACTORY* in Ihr Magento-System zu übernehmen
+- eventuellen Korrekturvorschlag von *ADDRESSFACTORY* in Ihr Magento-System zu übernehmen,
 - die Versandadresse manuell bearbeiten,
 - die Bestellung zu stornieren, oder
 - eine zurückgestellte Bestellung wieder freigeben.
 
 #### Massenaktion
 
-Um mehrere Bestellungen manuell analysieren zu lassen, navigieren Sie zur Bestellliste, wählen die zu analysierenden Bestellungen aus und verwenden die Massenaktion *Post Direkt Adressfactory* -> *Zustellbarkeit überprüfen* .
+Um mehrere Bestellungen manuell analysieren zu lassen, navigieren Sie zur Bestellliste, wählen die zu analysierenden Bestellungen aus und verwenden die Massenaktion *Post Direkt Adressfactory* -> *Zustellbarkeit überprüfen*.
+
 Für *Analyse und Korrektur* verwenden Sie die Massenaktion *Postdirekt Address Factory* -> *Zustellbarkeit überprüfen und verbessern*.
 
 ## Datenschutz
@@ -173,7 +174,7 @@ Das Modul sendet zur Ausführung der Adressen-Analyse persönliche Kundendaten a
 
 Die übermittelten Daten sind die Versandadresse einschließlich Vorname, Nachname, Straße, Hausnummer, Postleitzahl und Ort.
 
-Bevor Sie diese Daten an Deutsche Post Direkt übertragen, müssen Sie unter Umständen die Einwilligung der betroffenen Kunden einholen, z.B. über einen Hinweis in der Datenschutzerklärung Ihres Shops.
+Bevor Sie diese Daten an Deutsche Post Direkt übertragen, müssen Sie lt. DSGVO  die Einwilligung der betroffenen Kunden einholen, z.B. über einen Hinweis in der Datenschutzerklärung bzw. den AGB Ihres Shops.
 
 Die Datenschutzerklärung von Deutsche Post Direkt können sie [hier einsehen](https://www.deutschepost.de/de/d/deutsche-post-direkt/deutsche-post-direkt-datenschutz.html).
 
@@ -189,6 +190,6 @@ Wenn Sie Fragen haben oder auf Probleme stoßen, werfen Sie bitte zuerst einen B
 
 [postdirekt.support.netresearch.de](http://postdirekt.support.netresearch.de/)
 
-Sollte sich das Problem damit nicht beheben lassen, können Sie das Supportteam über das o.g. Portal oder per Mail unter postdirekt.support@netresearch.de kontaktieren.
+Sollte sich das Problem damit nicht beheben lassen, können Sie das [Supportteam über das o.g. Portal kontaktieren](http://postdirekt.support.netresearch.de/support/tickets/new) oder eine Mail an postdirekt.support@netresearch.de senden.
 
 

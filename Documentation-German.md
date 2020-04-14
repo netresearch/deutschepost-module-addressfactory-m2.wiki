@@ -74,7 +74,7 @@ Im diesem Konfigurationsbereich können folgende Einstellungen vorgenommen werde
 - *Log Level*: Auswahl der Protokollierungsstufe
 - *Konfigurationsname*: Tragen Sie hier den Name der gewünschten Abgleich-Konfiguration ein, den sie von Deutsche Post Direkt erhalten haben.
 - *Mandanten-Name*: Falls Sie die API-Anfragen dieses Moduls einem bestimmten Mandanten zuordnen möchten, tragen Sie hier den Benutzer des Mandanten ein.
-- *Nicht zustellbare Bestellungen*: Wenn aktiviert, werden nicht zustellbare Bestellungen automatisch nach der Adressanalyse zurückgestellt.
+- *Möglicherweise zustellbare Bestellungen*: Wenn aktiviert, werden möglicherweise zustellbare Bestellungen automatisch nach der Adressanalyse zurückgestellt (on hold).
 - *Unzustellbare Bestellungen*: Wenn aktiviert, werden unzustellbare Bestellungen automatisch nach der Adressanalyse storniert.
 - *Korrigierbare Bestellungen*: Wenn aktiviert, wird die Versand-Adresse falls möglich automatisch nach der Adressanalyse korrigiert.
 - *Automatische Adressen-Analyse*: Entscheiden Sie, ob die die Analyse nur manuell, automatisch via Cron oder automatisch bei Bestellungsabschluss durchgeführt werden soll.

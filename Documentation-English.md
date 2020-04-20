@@ -49,7 +49,7 @@ Install the module according to the instructions from the file *README.md* which
 
 ### Uninstallation
 
-To uninstall the module, follow the steps described in the file *README.md* which you can find in the module package..
+To uninstall the module, follow the steps described in the file *README.md* which you can find in the module package.
 
 ## Configuration
 
@@ -75,7 +75,7 @@ In this configuration section, the following settings can be made:
 - *Log Level*: Select the desired logging level
 - *Configuration Name*: Enter the name of the desired synchronization configuration that you have received from Deutsche Post Direkt here.
 - *Mandate Name*: If you want to assign the API requests of this module to a specific client, enter the username of the client here.
-- *Possibly deliverable Orders*: If activated, possibly deliverable orders are automatically put on hold after the address analysis.
+- *Non-deliverable Orders*: If activated, orders without probable delivery are automatically put on hold after the address analysis.
 - *Undeliverable Orders*: If activated, undeliverable orders are automatically cancelled after the address analysis.
 - *Improveable Orders*: If activated, the shipping address is automatically corrected after the address analysis if possible.
 - *Automatic Address Analysis*: Decide whether the analysis should only be performed manually, automatically via Cron or automatically on order placement.
@@ -107,8 +107,8 @@ You will find the *ADDRESSFACTORY DIRECT* info box below the shipping address. I
 
 First you will see a summary of the likelihood of delivery in the form of a deliverability-*score*. These are the possible *scores* and their meaning:
 
-- *Deliverable*: The address is deliverable, the recipient is known to the *ADDRESSFACTORY*
-- *Possibly deliverable*: The address is technically correct, but the recipient is not known to the *ADDRESSFACTORY*
+- *Deliverable*: The address is deliverable, the recipient is known to *ADDRESSFACTORY*
+- *Possibly deliverable*: The address is technically correct, but the recipient is not known to *ADDRESSFACTORY*
 - *Undeliverable*: The address is not correct or does not exist
 - *Correction recommended*: *ADDRESSFACTORY* has made significant changes at this address
 

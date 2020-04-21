@@ -22,7 +22,7 @@ The module does not have a sandbox mode. Access data are required in any case.
 
 Install the module according to the instructions from the file *README.md* which you can find in the module package. It is very important to follow all steps exactly as shown there. Do not skip any steps.
 
-You can also find more information in these files in the module package:
+You can find system requirements information in these files in the module package:
 
 - `README.md`
 - `composer.json`

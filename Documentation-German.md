@@ -8,30 +8,6 @@ Das Modul *Addressfactory* für Magento® 2 ermöglicht Ihnen die automatische A
 
 [[_TOC_]]
 
-## Voraussetzungen
-
-Die nachfolgenden Voraussetzungen müssen für den reibungslosen Betrieb des Moduls erfüllt sein.
-
-### Magento® 2
-
-Folgende Magento® 2-Versionen werden vom Modul unterstützt:
-
-- Open Source 2.3.0 und neuer
-- Commerce 2.3.0 und neuer
-
-### PHP
-
-Folgende PHP-Versionen werden vom Modul unterstützt:
-
-- PHP 7.1.3 und neuer
-
-Weitere Informationen finden Sie auch in diesen Dateien im Modulpackage:
-
-- `README.md`
-- `composer.json`
-
-Im Zweifelsfall sind die Versionsangaben in der Datei *composer.json* maßgeblich.
-
 ## Hinweise zur Verwendung des Moduls
 
 ### Zugangsdaten
@@ -45,6 +21,14 @@ Das Modul verfügt nicht über einen Sandbox-Modus. Es sind in jedem Fall Zugang
 ### Installation
 
 Installieren Sie das Modul gemäß der Anweisungen in der Datei *README.md*, die Sie im Modulpackage finden. Achten Sie darauf, alle Anweisungen exakt zu befolgen und keine Schritte zu überspringen.
+
+Informationen zu Systemvorraussetzungen finden Sie in diesen Dateien im Modulpackage:
+
+- `README.md`
+- `composer.json`
+
+Im Zweifelsfall sind die Versionsangaben in der Datei *composer.json* maßgeblich.
+
 
 ### Deinstallation
 

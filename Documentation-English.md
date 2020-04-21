@@ -8,31 +8,6 @@ The module *Addressfactory* for Magento® 2 allows you to automatically analyze 
 
 [[_TOC_]]
 
-
-## Requirements
-
-The following requirements must be met for the smooth operation of the module.
-
-### Magento® 2
-
-The following Magento® 2 versions are supported:
-
-- Open Source 2.3.0 and newer
-- Commerce 2.3.0 and newer
-
-### PHP
-
-These PHP versions are supported:
-
-- PHP 7.1.3 and newer
-
-You can also find more information in these files in the module package:
-
-- `README.md`
-- `composer.json`
-
-If in doubt: the version information in the file *composer.json* supersedes any other information.
-
 ## Hints for using the Module
 
 ### Login credentials
@@ -46,6 +21,13 @@ The module does not have a sandbox mode. Access data are required in any case.
 ### Installation
 
 Install the module according to the instructions from the file *README.md* which you can find in the module package. It is very important to follow all steps exactly as shown there. Do not skip any steps.
+
+You can also find more information in these files in the module package:
+
+- `README.md`
+- `composer.json`
+
+If in doubt: the version information in the file *composer.json* supersedes any other information.
 
 ### Uninstallation
 

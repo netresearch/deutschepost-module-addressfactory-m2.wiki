@@ -32,7 +32,7 @@ Im Zweifelsfall sind die Versionsangaben in der Datei *composer.json* maßgeblic
 
 ### Deinstallation
 
-Befolgen Sie die Anleitung aus der Datei *README.md* im Modulpackage, um das Modul zu deinstallieren. Die Datei *README.md* ist im Package enthalten.
+Befolgen Sie die Anleitung aus der Datei *README.md*, um das Modul zu deinstallieren. Die Datei *README.md* ist im Package enthalten.
 
 ## Konfiguration
 
@@ -51,23 +51,29 @@ Im diesem Konfigurationsbereich können folgende Einstellungen vorgenommen werde
 
 ### *ADDRESSFACTORY DIRECT* Einstellungen:
 
+![Screenshot_2020-06-17_at_08.46.43](uploads/30d43c177b8d1b78ce8239a32071cc4f/Screenshot_2020-06-17_at_08.46.43.png)
+
 - *Logging*: Wenn aktiviert, wird die Kommunikation mit dem *ADDRESSFACTORY DIRECT* Service, je nach Protokollierungsstufe, in `var/log/postdirekt_addressfactory.log` protokolliert.
 
 > Achtung: Logs können sensible Kundendaten enthalten! Die Protokollierung sollte nur zur Fehlerbehebung aktiviert werden. Anfallende Logs sollten regelmäßig gelöscht werden.
 
-- *Log Level*: Auswahl der Protokollierungsstufe
+- *Logging-Stufe*: Auswahl der Protokollierungsstufe
 - *Konfigurationsname*: Tragen Sie hier den Name der gewünschten Abgleich-Konfiguration ein, den sie von Deutsche Post Direkt erhalten haben.
 - *Mandanten-Name*: Falls Sie die API-Anfragen dieses Moduls einem bestimmten Mandanten zuordnen möchten, tragen Sie hier den Benutzer des Mandanten ein.
-- *Nicht zustellbare Bestellungen*: Wenn aktiviert, werden nicht sicher zustellbare Bestellungen automatisch nach der Adressanalyse zurückgestellt (on hold).
+- *Nicht zustellbare Bestellungen*: Wenn aktiviert, werden nicht sicher zustellbare Bestellungen automatisch nach der Adressanalyse zurückgestellt ("On Hold").
 - *Unzustellbare Bestellungen*: Wenn aktiviert, werden unzustellbare Bestellungen automatisch nach der Adressanalyse storniert.
 - *Korrigierbare Bestellungen*: Wenn aktiviert, wird die Versand-Adresse falls möglich automatisch nach der Adressanalyse korrigiert.
-- *Automatische Adressen-Analyse*: Entscheiden Sie, ob die die Analyse nur manuell, automatisch via Cron oder automatisch bei Bestellungsabschluss durchgeführt werden soll.
+- *Automatische Adress-Analyse*: Entscheiden Sie, ob die die Analyse nur manuell, automatisch via Cron oder automatisch bei Bestellungsabschluss durchgeführt werden soll.
 
 > Nutzen Sie die Option "Analyse bei Bestellungsabschluss" nur, falls im Zusammenhang mit "Analyse via Cron" Probleme auftreten. Wenden Sie sich zuvor an unseren [Support](#technischer_support).
 
 ## Modulnutzung
 
-Das Modul stellt im Adminpanel in der Bestellungsübersicht eine separate Spalte *Zustellbarkeits-Status* bereit. Die möglichen Einträge sind:
+Das Modul stellt im Adminpanel in der Bestellungsübersicht eine separate Spalte *Zustellbarkeits-Status* bereit.
+
+![Screenshot_2020-06-17_at_08.49.09](uploads/9309a2a8dd53c4e6f41b9ae8e809eb45/Screenshot_2020-06-17_at_08.49.09.png)
+
+Die möglichen Einträge sind:
 
 - Nicht analysiert (Manuelle Analyse oder keine deutsche Adresse)
 - Ausstehend (Nur bei "Analyse via Cron")
@@ -86,7 +92,11 @@ Die *ADDRESSFACTORY DIRECT* Infobox ist die zentrale Schaltstelle für die Funkt
 Verkäufe → Bestellungen → Ansehen
 ```
 
-Dort finden Sie unter der Versand-Adresse die *ADDRESSFACTORY DIRECT* Infobox. Falls bereits eine *ADDRESSFACTORY* Analyse durchgeführt wurde, werden hier die Ergebnisse angezeigt. Dazu gehören die folgenden Elemente:
+Dort finden Sie unter der Versand-Adresse die *ADDRESSFACTORY DIRECT* Infobox. Falls bereits eine *ADDRESSFACTORY* Analyse durchgeführt wurde, werden hier die Ergebnisse angezeigt.
+
+![Screenshot_2020-06-17_at_08.51.27](uploads/22badc90127af45220141f1b20af6cd1/Screenshot_2020-06-17_at_08.51.27.png)
+
+Dazu gehören die folgenden Elemente:
 
 Zunächst sehen Sie eine Zusammenfassung der Zustellbarkeitswahrscheinlichkeit in Form eines Zustellbarkeits-*Score*. Dies sind die möglichen *Scores* und ihre Bedeutung:
 
@@ -148,9 +158,9 @@ Daraufhin wird in der Infobox das Ergebnis der *ADDRESSFACTORY*-Analyse angezeig
 
 #### Massenaktion
 
-Um mehrere Bestellungen manuell analysieren zu lassen, navigieren Sie zur Bestellliste, wählen die zu analysierenden Bestellungen aus und verwenden die Massenaktion *Post Direkt Adressfactory* -> *Zustellbarkeit überprüfen*.
+Um mehrere Bestellungen manuell analysieren zu lassen, navigieren Sie zur Bestellliste, wählen die zu analysierenden Bestellungen aus und verwenden die Massenaktion *Versandadresse validieren (ADDRESSFACTORY)* -> *Versandaddresse prüfen*.
 
-Für *Analyse und Korrektur* verwenden Sie die Massenaktion *Postdirekt Address Factory* -> *Zustellbarkeit überprüfen und verbessern*.
+Für *Analyse und Korrektur* verwenden Sie die Massenaktion *Versandadresse validieren (ADDRESSFACTORY)* -> *Versandaddresse prüfen & autom. korrigieren*.
 
 ## Datenschutz
 
@@ -164,7 +174,7 @@ Die Datenschutzerklärung von Deutsche Post Direkt können sie [hier einsehen](h
 
 ## Fehlerbehebung
 
-Die Spalte *Zustellbarkeits-Status* in der Bestellliste und die *Adressfactory Direct* -Infobox der Bestelldetailseite zeigen an, wenn eine Adressen-Analyse fehlgeschlagen ist.
+Die Spalte *Versandadressen-Prüfungsstatus* in der Bestellliste und die *Adressfactory Direct* -Infobox der Bestelldetailseite zeigen an, wenn eine Adressen-Analyse fehlgeschlagen ist.
 
 Haben Sie das Logging aktiviert, können Sie im Magento Log-Verzeichnis in der Log-Datei (`var/log/postdirekt_ADDRESSFACTORY.log`) die Fehlerursache ermitteln.
 
@@ -175,5 +185,4 @@ Wenn Sie Fragen haben oder auf Probleme stoßen, werfen Sie bitte zuerst einen B
 [postdirekt.support.netresearch.de](http://postdirekt.support.netresearch.de/)
 
 Sollte sich das Problem damit nicht beheben lassen, können Sie das [Supportteam über das o.g. Portal kontaktieren](http://postdirekt.support.netresearch.de/support/tickets/new) oder eine Mail an postdirekt.support@netresearch.de senden.
-
 

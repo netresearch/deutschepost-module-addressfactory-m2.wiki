@@ -50,6 +50,8 @@ In this configuration section, the following settings can be made:
 
 ### *ADDRESSFACTORY DIRECT* Settings:
 
+![Screenshot_2020-06-17_at_09.21.12](uploads/80c034099b6bee4161b3a1064fab34b0/Screenshot_2020-06-17_at_09.21.12.png)
+
 - *Logging*: If enabled, communication with the *ADDRESSFACTORY DIRECT* service is logged in `var/log/postdirekt_addressfactory.log`, depending on the logging level.
 
 > Attention: Logs can contain sensitive customer data! Logging should only be activated for troubleshooting purposes. The logs should be deleted regularly.
@@ -66,7 +68,11 @@ In this configuration section, the following settings can be made:
 
 ## Module usage
 
-The module provides a separate column *Delivery status* in the Orders grid in the admin panel. The possible entries are:
+The module provides a separate column *Delivery status* in the Orders grid in the admin panel.
+
+![Screenshot_2020-06-17_at_09.22.17](uploads/87bc5560acb9081880b3ef6ba7ac4f7e/Screenshot_2020-06-17_at_09.22.17.png)
+
+The possible entries are:
 
 - Not analysed (manual analysis or no German address)
 - Pending (only for "Analysis via Cron")
@@ -85,7 +91,11 @@ The *ADDRESSFACTORY DIRECT* info box is the central point for the functions of t
 Sales → Orders → View
 ```
 
-You will find the *ADDRESSFACTORY DIRECT* info box below the shipping address. If an *ADDRESSFACTORY* analysis has already been performed, the results are displayed here. This includes the following elements:
+You will find the *ADDRESSFACTORY DIRECT* info box below the shipping address. If an *ADDRESSFACTORY* analysis has already been performed, the results are displayed here. 
+
+![Screenshot_2020-06-17_at_09.23.00](uploads/536fbaea338c02fd728e80e5fdbbd47d/Screenshot_2020-06-17_at_09.23.00.png)
+
+This includes the following elements:
 
 First you will see a summary of the likelihood of delivery in the form of a deliverability-*score*. These are the possible *scores* and their meaning:
 

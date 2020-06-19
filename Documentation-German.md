@@ -79,7 +79,7 @@ Die möglichen Einträge sind:
 - Ausstehend (Nur bei "Analyse via Cron")
 - Unzustellbar
 - Zustellbar
-- Eventuell zustellbar
+- Möglicherweise zustellbar
 - Korrektur empfohlen
 - Adresse korrigiert
 - Analyse fehlgeschlagen

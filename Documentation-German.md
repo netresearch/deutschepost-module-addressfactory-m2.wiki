@@ -75,11 +75,11 @@ Das Modul stellt im Adminpanel in der Bestellungsübersicht eine separate Spalte
 
 Die möglichen Einträge sind:
 
-- Nicht analysiert (Manuelle Analyse oder keine deutsche Adresse)
+- Nicht geprüft (Manuelle Analyse oder keine deutsche Adresse)
 - Ausstehend (Nur bei "Analyse via Cron")
 - Unzustellbar
 - Zustellbar
-- Möglicherweise zustellbar
+- Eventuell zustellbar
 - Korrektur empfohlen
 - Adresse korrigiert
 - Analyse fehlgeschlagen

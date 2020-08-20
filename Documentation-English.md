@@ -50,8 +50,6 @@ In this configuration section, the following settings can be made:
 
 ### *ADDRESSFACTORY DIRECT* Settings:
 
-![Screenshot_2020-06-17_at_09.21.12](uploads/80c034099b6bee4161b3a1064fab34b0/Screenshot_2020-06-17_at_09.21.12.png)
-
 - *Logging*: If enabled, communication with the *ADDRESSFACTORY DIRECT* service is logged in `var/log/postdirekt_addressfactory.log`, depending on the logging level.
 
 > Attention: Logs can contain sensitive customer data! Logging should only be activated for troubleshooting purposes. The logs should be deleted regularly.
@@ -59,10 +57,10 @@ In this configuration section, the following settings can be made:
 - *Log Level*: Select the desired logging level
 - *Configuration Name*: Enter the name of the desired synchronization configuration that you have received from Deutsche Post Direkt here.
 - *Mandate Name*: If you want to assign the API requests of this module to a specific client, enter the username of the client here.
-- *Non-deliverable Orders*: If activated, orders without probable delivery are automatically put on hold after the address analysis.
-- *Undeliverable Orders*: If activated, undeliverable orders are automatically cancelled after the address analysis.
-- *Improveable Orders*: If activated, the shipping address is automatically corrected after the address analysis if possible.
-- *Automatic Address Analysis*: Decide whether the analysis should only be performed manually, automatically via Cron or automatically on order placement.
+- *Automatically Put on Hold*: If activated, orders without probable delivery ("undeliverable", "possibly deliverable" or "analysis failed") are automatically put on hold after the address analysis.
+- *Automatically Cancel*: If activated, undeliverable orders are automatically cancelled after the address analysis.
+- *Automatically Update Shipping Address*: If activated, the order shipping address is automatically corrected after the address analysis (if available).
+- *Automatic Address Analysis*: Decide whether the analysis should only be performed manually, automatically via Cron or automatically on order placement. It will always be possible to perform analyses manually as well.
 
 > Only use the option "Analysis on Order placement" if problems occur in connection with "Analysis via Cron". Please contact our [support](#Technical_support) first.
 
@@ -119,7 +117,7 @@ The info box also contains further actions. Here you can:
 The address analysis is automatically performed on order placement. If you have activated all options in the [Configuration](#addressfactory_direct_settings):
 
 - the address is automatically corrected if possible,
-- the order is set on hold i "possibly deliverable" (can manually unhold),
+- the order is set on hold if "possibly deliverable" (can manually unhold),
 - the order is canceled if undeliverable.
 
 If you have not activated automatic correction, holding, or cancelling, you can do this [manually](#manual_address analysis).

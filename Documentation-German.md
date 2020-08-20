@@ -51,8 +51,6 @@ Im diesem Konfigurationsbereich können folgende Einstellungen vorgenommen werde
 
 ### *ADDRESSFACTORY DIRECT* Einstellungen:
 
-![Screenshot_2020-06-17_at_08.46.43](uploads/30d43c177b8d1b78ce8239a32071cc4f/Screenshot_2020-06-17_at_08.46.43.png)
-
 - *Logging*: Wenn aktiviert, wird die Kommunikation mit dem *ADDRESSFACTORY DIRECT* Service, je nach Protokollierungsstufe, in `var/log/postdirekt_addressfactory.log` protokolliert.
 
 > Achtung: Logs können sensible Kundendaten enthalten! Die Protokollierung sollte nur zur Fehlerbehebung aktiviert werden. Anfallende Logs sollten regelmäßig gelöscht werden.
@@ -60,9 +58,9 @@ Im diesem Konfigurationsbereich können folgende Einstellungen vorgenommen werde
 - *Logging-Stufe*: Auswahl der Protokollierungsstufe
 - *Konfigurationsname*: Tragen Sie hier den Name der gewünschten Abgleich-Konfiguration ein, den sie von Deutsche Post Direkt erhalten haben.
 - *Mandanten-Name*: Falls Sie die API-Anfragen dieses Moduls einem bestimmten Mandanten zuordnen möchten, tragen Sie hier den Benutzer des Mandanten ein.
-- *Nicht zustellbare Bestellungen*: Wenn aktiviert, werden nicht sicher zustellbare Bestellungen automatisch nach der Adressanalyse zurückgestellt ("On Hold").
-- *Unzustellbare Bestellungen*: Wenn aktiviert, werden unzustellbare Bestellungen automatisch nach der Adressanalyse storniert.
-- *Korrigierbare Bestellungen*: Wenn aktiviert, wird die Versand-Adresse falls möglich automatisch nach der Adressanalyse korrigiert.
+- *Automatisch zurückstellen*: Wenn aktiviert, werden nicht sicher zustellbare Bestellungen ("Unzustellbar", "Eventuell zustellbar" oder "Analyse fehlgeschlagen") automatisch nach der Adressanalyse zurückgestellt ("On Hold").
+- *Automatisch stornieren*: Wenn aktiviert, werden unzustellbare Bestellungen automatisch nach der Adressanalyse storniert.
+- *Versandadresse automatisch aktualisieren*: Wenn aktiviert, wird die Versand-Adresse falls möglich automatisch nach der Adressanalyse korrigiert.
 - *Automatische Adress-Analyse*: Entscheiden Sie, ob die die Analyse nur manuell, automatisch via Cron oder automatisch bei Bestellungsabschluss durchgeführt werden soll.
 
 > Nutzen Sie die Option "Analyse bei Bestellungsabschluss" nur, falls im Zusammenhang mit "Analyse via Cron" Probleme auftreten. Wenden Sie sich zuvor an unseren [Support](#technischer_support).

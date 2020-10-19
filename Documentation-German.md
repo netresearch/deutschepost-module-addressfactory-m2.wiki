@@ -2,7 +2,7 @@
 
 Das *ADDRESSFACTORY* System von Deutsche Post Direkt erlaubt es Ihnen, Ihre Adressdaten von Deutsche Post Direkt korrigieren, anreichern und um Dubletten bereinigen zu lassen. 
 
-Das Modul *Addressfactory* für Magento 2 ermöglicht Ihnen die automatische Analyse und Korrektur von Versand-Adressen in Ihrem Shopsystem durch den Service von Deutsche Post Direkt.
+Das Modul *ADDRESSFACTORY* für Magento 2 ermöglicht Ihnen die automatische Analyse und Korrektur von Versand-Adressen in Ihrem Shopsystem durch den Service von Deutsche Post Direkt.
 
 ## Inhaltsverzeichnis
 
@@ -14,7 +14,7 @@ Das Modul *Addressfactory* für Magento 2 ermöglicht Ihnen die automatische Ana
 
 Das Modul kommuniziert mit dem Service *ADDRESSFACTORY DIRECT* von Deutsche Post Direkt. Zur Nutzung sind entsprechende Zugangsdaten notwendig, welche Sie von Deutsche Post Direkt erhalten.
 
-Weitere Informationen: https://www.deutschepost.de/de/d/deutsche-post-direkt/datafactory.html
+Weitere Informationen: https://www.deutschepost.de/de/d/deutsche-post-direkt/addressfactory.html
 
 Das Modul verfügt nicht über einen Sandbox-Modus. Es sind in jedem Fall Zugangsdaten erforderlich.
 
@@ -166,9 +166,7 @@ Das Modul sendet zur Ausführung der Adressen-Analyse persönliche Kundendaten a
 
 Die übermittelten Daten sind die Versandadresse einschließlich Vorname, Nachname, Straße, Hausnummer, Postleitzahl und Ort.
 
-Bevor Sie diese Daten an Deutsche Post Direkt übertragen, müssen Sie lt. DSGVO  die Einwilligung der betroffenen Kunden einholen, z.B. über einen Hinweis in der Datenschutzerklärung bzw. den AGB Ihres Shops.
-
-Die Datenschutzerklärung von Deutsche Post Direkt können sie [hier einsehen](https://www.deutschepost.de/de/d/deutsche-post-direkt/deutsche-post-direkt-datenschutz.html).
+Deutsche Post Direkt erbringt die Leistungen im Bereich der Produktfamilie ADDRESSFACTORY als Auftragsverarbeiter gemäß Art. 28 DSGVO. Zu diesem Zweck wird Deutsche Post Direkt einen gesonderten Auftragsverarbeitungsvertrag gemäß Art. 28 DSGVO mit Ihnen abschließen. 
 
 ## Fehlerbehebung
 

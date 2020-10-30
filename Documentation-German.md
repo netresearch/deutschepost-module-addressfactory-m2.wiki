@@ -67,7 +67,7 @@ Im diesem Konfigurationsbereich können folgende Einstellungen vorgenommen werde
 
 ## Modulnutzung
 
-Das Modul stellt im Adminpanel in der Bestellungsübersicht eine separate Spalte *Zustellbarkeits-Status* bereit.
+Das Modul stellt im Adminpanel in der Bestellungsübersicht eine separate Spalte *Versandadressen - Prüfungsstatus* bereit.
 
 ![Screenshot_2020-06-17_at_08.49.09](uploads/9309a2a8dd53c4e6f41b9ae8e809eb45/Screenshot_2020-06-17_at_08.49.09.png)
 
@@ -96,14 +96,14 @@ Dort finden Sie unter der Versand-Adresse die *ADDRESSFACTORY DIRECT* Infobox. F
 
 Dazu gehören die folgenden Elemente:
 
-Zunächst sehen Sie eine Zusammenfassung der Zustellbarkeitswahrscheinlichkeit in Form eines Zustellbarkeits-*Score*. Dies sind die möglichen *Scores* und ihre Bedeutung:
+Zunächst sehen Sie eine Zusammenfassung der Zustellbarkeitswahrscheinlichkeit in Form eines Zustellbarkeits-*Aussage*. Dies sind die möglichen *Ergebnisse* und ihre Bedeutung:
 
-- *Zustellbar*: Die Adresse ist zustellbar, der Empfänger ist *ADDRESSFACTORY* bekannt
+- *Versandaddresse zustellbar*: Die Adresse ist zustellbar, der Empfänger ist *ADDRESSFACTORY* bekannt
 - *Möglicherweise zustellbar*: Die Adresse ist postalisch korrekt, aber der Empfänger ist *ADDRESSFACTORY* nicht bekannt 
-- *Unzustellbar*: Die Adresse ist nicht postalisch korrekt oder existiert nicht
+- *Versandadresse unzustellbar*: Die Adresse ist postalisch nicht korrekt/existiert nicht oder die angefragte Person ist dort als "nicht zustellbar" bekannt
 - *Korrektur empfohlen*: *ADDRESSFACTORY* hat an dieser Adresse maßgebliche Änderungen vorgenommen
 
-Darunter sehen Sie, falls verfügbar, eine Liste von für die Zustellbarkeit relevanten Informationen. Diese Daten werden aus den Status-Schlüsseln der *ADDRESSFACTORY*-Analyse zusammengestellt. Wenn Sie den zugrunde liegenden Schlüssel erfahren möchten, halten Sie Ihren Mauszeiger einen Moment über einem Eintrag.
+Darunter sehen Sie, falls verfügbar, eine Liste von für die Zustellbarkeit relevanten Informationen. Diese Daten werden aus den Status-Schlüsseln der *ADDRESSFACTORY*-Analyse zusammengestellt. Wenn Sie den zugrunde liegenden Schlüssel erfahren möchten, halten Sie Ihren Mauszeiger einen Moment über einen Eintrag.
 
 Falls verfügbar, wird darunter eine Vorschau der durch *ADDRESSFACTORY* korrigierten Versandadresse angezeigt. Änderungen zur Ursprungsadresse werden farbig hervorgehoben. Falls Sie diese korrigierte Adresse in die Magento-Bestellung übernehmen möchten, wählen Sie die Schaltfläche "Automatisch korrigieren".
 
@@ -117,35 +117,35 @@ Außerdem stehen Ihnen in der Infobox weitere Aktionen zur Verfügung. Hier kön
 
 #### Analyse bei Bestellabschluß
 
-Die Adressen-Analyse wird automatisch nach Bestellabschluß durchgeführt. Haben Sie alle Optionen in der [Konfiguration](#addressfactory_direct_einstellungen) aktiviert, wird: 
+Die Validierung der Versandadresse wird automatisch nach Bestellabschluß durchgeführt. Haben Sie alle Optionen in der [Konfiguration](#addressfactory_direct_einstellungen) aktiviert, wird: 
 
 - die Adresse automatisch korrigiert sofern möglich,
-- die Bestellung bei "möglicherweiser Zustellbarkeit" zurückgestellt (kann manuell wieder freigeben werden),
+- die Bestellung bei "Möglicherweise Zustellbar" zurückgestellt (kann manuell wieder freigeben werden),
 - die Bestellung bei Unzustellbarkeit storniert.
 
 Haben Sie keine automatische Korrektur, Zurückstellung oder Stornierung aktiviert, können Sie dies [manuell](#manuelle_adressen-analyse) vornehmen.
 
 #### Analyse via Cron
 
-Sie können die Versand-Adressen aller neu eingehenden Bestelllungen automatisiert alle 5 Minuten analysieren und je nach [Konfiguration](#addressfactory_direct_einstellungen) aktualisieren lassen.
+Sie können die Versandadressen aller neu eingehenden Bestelllungen automatisiert alle 5 Minuten analysieren und je nach [Konfiguration](#addressfactory_direct_einstellungen) aktualisieren lassen.
 
-Es wird empfohlen, den Zustellbarkeits-Status im Auge zu behalten, um eine Anhäufung fehlgeschlagener Analysen zu vermeiden. 
+Es wird empfohlen, den Prüfungsstatus im Auge zu behalten, um eine Anhäufung fehlgeschlagener Analysen zu vermeiden.
 
 ### Manuelle Adressen-Analyse
 
-Die manuelle Adressen-Analyse kann im Adminpanel einzeln oder gesammelt (Massenaktion) durchgeführt werden.
+Die manuelle Validierung der Versandadresse kann im Adminpanel einzeln oder gesammelt (Massenaktion) durchgeführt werden.
 
 #### Einzelanalyse
 
-Um die Versand-Adresse einer einzelnen Bestellung zu analysieren, navigieren Sie zur Bestellungs-Detailseite.
+Um die Versandadresse einer einzelnen Bestellung zu analysieren, navigieren Sie zur Bestellungs-Detailseite.
 
 ```
 Verkäufe → Bestellungen → Ansehen
 ```
 
-Dort finden Sie unter der Versand-Adresse die *ADDRESSFACTORY DIRECT* Infobox.
+Dort finden Sie unter der Versandadresse die *ADDRESSFACTORY DIRECT* Infobox.
 
-Klicken Sie auf die Schaltfläche *Zustellbarkeits-Analyse durchführen*, um die Analyse durchzuführen.
+Klicken Sie auf die Schaltfläche *Versandadresse prüfen*, um die Analyse durchzuführen.
 
 Daraufhin wird in der Infobox das Ergebnis der *ADDRESSFACTORY*-Analyse angezeigt. Sie haben nun die folgenden Möglichkeiten:
 

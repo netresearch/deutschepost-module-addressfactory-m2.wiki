@@ -96,7 +96,7 @@ Dort finden Sie unter der Versand-Adresse die *ADDRESSFACTORY DIRECT* Infobox. F
 
 Dazu gehören die folgenden Elemente:
 
-Zunächst sehen Sie eine Zusammenfassung der Zustellbarkeitswahrscheinlichkeit in Form eines Zustellbarkeits-*Aussage*. Dies sind die möglichen *Ergebnisse* und ihre Bedeutung:
+Zunächst sehen Sie eine Zusammenfassung der Zustellbarkeitswahrscheinlichkeit in Form einer Zustellbarkeits-*Aussage*. Dies sind die möglichen *Ergebnisse* und ihre Bedeutung:
 
 - *Versandaddresse zustellbar*: Die Adresse ist zustellbar, der Empfänger ist *ADDRESSFACTORY* bekannt
 - *Möglicherweise zustellbar*: Die Adresse ist postalisch korrekt, aber der Empfänger ist *ADDRESSFACTORY* nicht bekannt 
@@ -131,7 +131,7 @@ Sie können die Versandadressen aller neu eingehenden Bestelllungen automatisier
 
 Es wird empfohlen, den Prüfungsstatus im Auge zu behalten, um eine Anhäufung fehlgeschlagener Analysen zu vermeiden.
 
-### Manuelle Adressen-Analyse
+### Versandadresse manuell validieren
 
 Die manuelle Validierung der Versandadresse kann im Adminpanel einzeln oder gesammelt (Massenaktion) durchgeführt werden.
 
@@ -162,15 +162,15 @@ Für *Analyse und Korrektur* verwenden Sie die Massenaktion *Versandadresse vali
 
 ## Datenschutz
 
-Das Modul sendet zur Ausführung der Adressen-Analyse persönliche Kundendaten an den Deutsche Post Direkt *ADDRESSFACTORY DIRECT* Webservice. 
+Das Modul sendet zur Ausführung der Adressen-Analyse persönliche Kundendaten an den Deutsche Post Direkt *ADDRESSFACTORY DIRECT* Webservice.
 
 Die übermittelten Daten sind die Versandadresse einschließlich Vorname, Nachname, Straße, Hausnummer, Postleitzahl und Ort.
 
-Deutsche Post Direkt erbringt die Leistungen im Bereich der Produktfamilie ADDRESSFACTORY als Auftragsverarbeiter gemäß Art. 28 DSGVO. Zu diesem Zweck wird Deutsche Post Direkt einen gesonderten Auftragsverarbeitungsvertrag gemäß Art. 28 DSGVO mit Ihnen abschließen. 
+Deutsche Post Direkt erbringt die Leistungen im Bereich der Produktfamilie ADDRESSFACTORY als Auftragsverarbeiter gemäß Art. 28 DSGVO. Zu diesem Zweck wird Deutsche Post Direkt einen gesonderten Auftragsverarbeitungsvertrag gemäß Art. 28 DSGVO mit Ihnen abschließen.
 
 ## Fehlerbehebung
 
-Die Spalte *Versandadressen-Prüfungsstatus* in der Bestellliste und die *Adressfactory Direct* -Infobox der Bestelldetailseite zeigen an, wenn eine Adressen-Analyse fehlgeschlagen ist.
+Die Spalte *Versandadressen-Prüfungsstatus* in der Bestellliste und die *ADDRESSFACTORY DIRECT* -Infobox der Bestelldetailseite zeigen an, wenn eine Adressen-Analyse fehlgeschlagen ist.
 
 Haben Sie das Logging aktiviert, können Sie im Magento Log-Verzeichnis in der Log-Datei (`var/log/postdirekt_ADDRESSFACTORY.log`) die Fehlerursache ermitteln.
 
@@ -181,4 +181,3 @@ Wenn Sie Fragen haben oder auf Probleme stoßen, werfen Sie bitte zuerst einen B
 [postdirekt.support.netresearch.de](http://postdirekt.support.netresearch.de/)
 
 Sollte sich das Problem damit nicht beheben lassen, können Sie das [Supportteam über das o.g. Portal kontaktieren](http://postdirekt.support.netresearch.de/support/tickets/new) oder eine Mail an postdirekt.support@netresearch.de senden.
-

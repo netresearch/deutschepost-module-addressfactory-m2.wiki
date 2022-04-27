@@ -61,6 +61,7 @@ In this configuration section, the following settings can be made:
 - *Automatically Cancel*: If activated, undeliverable orders are automatically cancelled after the address analysis.
 - *Automatically Update Shipping Address*: If activated, the order shipping address is automatically corrected after the address analysis (if available).
 - *Automatic Address Analysis*: Decide whether the analysis should only be performed manually, automatically via Cron or automatically on order placement. It will always be possible to perform analyses manually as well.
+- *Automatic validation*:  If activated, manually edited analysis results are sent to the validation service again. Otherwise, manual editing is considered valid.
 
 > Only use the option "Analysis on Order placement" if problems occur in connection with "Analysis via Cron". Please contact our [support](#Technical_support) first.
 

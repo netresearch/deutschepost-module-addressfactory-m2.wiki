@@ -62,6 +62,7 @@ Im diesem Konfigurationsbereich können folgende Einstellungen vorgenommen werde
 - *Automatisch stornieren*: Wenn aktiviert, werden unzustellbare Bestellungen automatisch nach der Adressanalyse storniert.
 - *Versandadresse automatisch aktualisieren*: Wenn aktiviert, wird die Versand-Adresse falls möglich automatisch nach der Adressanalyse korrigiert.
 - *Automatische Adress-Analyse*: Entscheiden Sie, ob die die Analyse nur manuell, automatisch via Cron oder automatisch bei Bestellungsabschluss durchgeführt werden soll.
+- *Automatische Validierung*: Wenn aktiviert, werden manuell bearbeitete Analyseergebnisse erneut an den Validierungsdienst gesendet. Andernfalls gilt die manuelle Bearbeitung als gültig.
 
 > Nutzen Sie die Option "Analyse bei Bestellungsabschluss" nur, falls im Zusammenhang mit "Analyse via Cron" Probleme auftreten. Wenden Sie sich zuvor an unseren [Support](#technischer_support).
 
